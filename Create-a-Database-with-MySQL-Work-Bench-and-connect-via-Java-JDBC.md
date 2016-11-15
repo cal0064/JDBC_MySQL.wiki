@@ -16,8 +16,20 @@ password - Click on Store in Value Button - give the password you Created .
 Default Schema - MySql Default is test - pre Populated . If you have created a DB already - you can give that . For this example i have created a Schema called world , and made that my users (cal0064)`s default Schema. Somewhere to log on to when you open the DB connection .
 Test Connection 
 
-Back on the Home Screen , Double click on the new Database Connection 
-Run Following commands 
-use <databaseName>
+Your account should be now associated with your Schema directly , with standard access .  You might want to create a table like the following 
+
+`create table Employee(`
+`id int,`
+`name varchar(30)`
+`);`
+and insert some values
+
+`insert into Employee values`
+`(`
+`10511110965, 'Kaustav Chatterjee'`
+`)`
+`commit`
+
+
 
 
